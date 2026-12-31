@@ -4,7 +4,7 @@ Any pay, in any period, in two currencies.
 
 **Live:** https://ratecalculator.useful-indeed.com
 
-Rate Calculator converts pay between yearly, monthly, weekly, daily and hourly amounts and shows each one in a second currency. Type into any box on either side and the others follow. You can set your own hours per day, days per week and weeks per year, and replace the market rate with the one your bank or remittance service gives you.
+Rate Calculator converts pay between yearly, monthly, weekly, daily and hourly amounts and shows each one in a second currency. Type into any box on either side and the others follow. You can set your own hours per day, days per week and weeks per year, and replace the market rate with the one your bank or remittance service gives you. It also compares two jobs, checks a raise against inflation, works out a freelance rate and adds up a week of hours with overtime.
 
 ## How to use
 
